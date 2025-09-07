@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Sameh - Portfolio</title>
+    <meta name="description" content="Ahmed Sameh - Computer Science student and Junior Machine Learning Engineer portfolio website showcasing skills, projects, and experience">
+    <meta name="keywords" content="Ahmed Sameh, portfolio, machine learning, data engineering, computer science, python, data analysis">
+    <meta name="author" content="Ahmed Sameh">
+    <meta property="og:title" content="Ahmed Sameh - Portfolio">
+    <meta property="og:description" content="Ahmed Sameh - Computer Science student and Junior Machine Learning Engineer portfolio website">
+    <meta property="og:image" content="profile.jpg.png">
+    <meta property="og:url" content="https://ahmedsameh.com">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="usp-styles.css">
+    <link rel="stylesheet" href="cartoon-character.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+</head>
+<body>
+    <!-- Background Particles -->
+    <div id="particles-js" class="particles-container"></div>
+    <div class="gradient-background"></div>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#home">Ahmed Sameh <i class="fas fa-star"></i></a>
+            </div>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="lang-toggle" class="lang-toggle">العربية</button>
+            </div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#about" class="dropdown-toggle">About <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="#about">About Me</a>
+                            <a href="#education">Education</a>
+                            <a href="#experience">Experience</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#projects" class="dropdown-toggle">Projects <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="#projects">All Projects</a>
+                            <a href="#projects">Machine Learning</a>
+                            <a href="#projects">Web Development</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#skills" class="dropdown-toggle">Skills <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="#skills">Technical Skills</a>
+                            <a href="#skills">Soft Skills</a>
+                        </div>
+                    </li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#certificates">Certificates</a></li>
+                    <li><a href="#institutions">Institutions</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home">
+        <div class="container">
+            <div class="header-content">
+                <div class="profile-image">
+                    <img src="profile.jpg.png" alt="Ahmed Sameh Profile Photo" loading="lazy">
+                </div>
+                <div class="header-text animate__animated animate__fadeInRight animate__delay-0.5s">
+                    <h1 class="animate__animated animate__fadeInDown animate__delay-1s">Ahmed Sameh</h1>
+                    <p class="tagline animate__animated animate__fadeInUp animate__delay-1.5s">I'm a <span class="typing-text"></span></p>
+                    <p class="summary animate__animated animate__fadeInUp animate__delay-1.7s">Turning data into insights & building AI-powered solutions.</p>
+                    <p class="location animate__animated animate__fadeInUp animate__delay-2s"><i class="fas fa-map-marker-alt animate__animated animate__pulse animate__infinite"></i> El-Shorouk, Cairo, Egypt</p>
+                    <div class="hero-buttons animate__animated animate__fadeInUp animate__delay-2.5s">
+                        <a href="https://drive.google.com/file/d/1JFGh_TQCxV6H6IAnzF8zKGM_MwNy7OTc/view?usp=drive_link" target="_blank" class="btn primary-btn animate__animated animate__pulse animate__delay-3s"><i class="fas fa-download"></i> Download CV</a>
+                        <a href="#contact" class="btn secondary-btn animate__animated animate__pulse animate__delay-3.5s"><i class="fas fa-envelope"></i> Contact Me</a>
+                    </div>
+                    <div class="social-links animate__animated animate__fadeInUp animate__delay-3s">
+                        <a href="tel:+201095449007" aria-label="Phone" class="animate__animated animate__bounceIn animate__delay-3.5s"><i class="fas fa-phone"></i></a>
+                        <a href="mailto:ahmedsameh01095@gmail.com" aria-label="Email" class="animate__animated animate__bounceIn animate__delay-4s"><i class="fas fa-envelope"></i></a>
+                        <a href="https://www.linkedin.com/in/ahmed-sammeh/" target="_blank" aria-label="LinkedIn" class="animate__animated animate__bounceIn animate__delay-4.5s"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/aahhmmeeds" target="_blank" aria-label="GitHub" class="animate__animated animate__bounceIn animate__delay-5s"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-particles"></div>
+    </header>
+
+    <!-- USP Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="profile.jpg.png" alt="Ahmed Sameh Profile Photo" loading="lazy">
+                </div>
+                <div class="about-text fade-in">
+                    <p><strong>Data Scientist and Machine Learning Engineer</strong> with a strong academic foundation in <em>Artificial Intelligence</em> from <strong>Thebes Academy</strong>, combined with intensive practical experience from the pioneering <strong>DEPI program</strong> and <strong>Zewail City</strong>.</p>
+                    
+                    <p>Specializes in the <strong>full data lifecycle</strong>:</p>
+                    <ul class="about-skills">
+                        <li><strong>Data Engineering:</strong> ETL, SQL, Python</li>
+                        <li><strong>Data Analysis:</strong> NumPy, Pandas</li>
+                        <li><strong>Machine Learning:</strong> scikit-learn, TensorFlow</li>
+                        <li><strong>Data Visualization:</strong> Power BI</li>
+                    </ul>
+                    
+                    <p>My projects in <em>employee attrition prediction</em>, <em>road accident severity analysis</em>, and <em>medical diagnostics</em> demonstrate my ability to transform raw data into <strong>measurable, intelligent solutions</strong> with real-world impact.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-content">
+                <div class="education-item fade-in">
+                    <h3>Thebes Academy of Science and Technology</h3>
+                    <p class="education-subtitle">Computer Science | Artificial Intelligence</p>
+                    <p class="education-period">September 2022 - Present</p>
+                </div>
+                
+                <div class="relevant-courses fade-in">
+                    <h3>Relevant Coursework</h3>
+                    <ul class="courses-list">
+                        <li>Data Structures</li>
+                        <li>Software Engineering</li>
+                        <li>Algorithms Analysis</li>
+                        <li>Database Management</li>
+                        <li>Artificial Intelligence</li>
+                        <li>CCNA</li>
+                        <li>Web Development</li>
+                        <li>Computer Architecture</li>
+                        <li>Microprocessor</li>
+                        <li>Compiler Design</li>
+                        <li>Operating System</li>
+                    </ul>
+                </div>
+            </div>
+    </section>
+    
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="experience-content">
+                <div class="experience-item fade-in">
+                    <h3>Digital Egypt Pioneers Initiative (DEPI)</h3>
+                    <p class="experience-position">Data Engineering Trainee</p>
+                    <p class="experience-location">Cairo, Egypt</p>
+                    <p class="experience-period">June 2025 - Until now</p>
+                    <ul class="experience-details">
+                        <li data-icon="fa-laptop-code">Participating in a structured training program covering key concepts in data engineering such as Python programming, SQL, ETL pipelines, and data analysis techniques.</li>
+                        <li data-icon="fa-tools">Acquiring practical experience using tools including Pandas, NumPy, Excel, and Power BI for cleaning, transforming, and visualizing data.</li>
+                        <li data-icon="fa-database">Engaged in real-world data tasks involving the full ETL process — from data extraction to loading into dashboards.</li>
+                        <li data-icon="fa-users">Contributing to team-based projects aimed at improving business insights and ensuring data quality.</li>
+                        <li data-icon="fa-code">Completed over 150 hands-on NumPy problems to sharpen expertise in numerical computing and array operations.</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item fade-in">
+                    <h3>Zewail City of Science and Technology</h3>
+                    <p class="experience-position">Artificial Intelligence Intern</p>
+                    <p class="experience-location">Cairo, Egypt</p>
+                    <p class="experience-period">August 2023 - October 2023</p>
+                    <ul class="experience-details">
+                        <li data-icon="fa-python">Hands-on experience with Python for data analysis using NumPy and Pandas.</li>
+                        <li data-icon="fa-brain">Earned foundational knowledge in AI and Machine Learning algorithms (e.g., Linear Regression, Decision Trees, Naive Bayes.</li>
+                        <li data-icon="fa-lightbulb">Improved analytical thinking and problem-solving skills.</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item fade-in">
+                    <h3>National Telecommunication Institute (NTI) – Huawei Academy</h3>
+                    <p class="experience-position">Artificial Intelligence, Machine Learning & Deep Learning</p>
+                    <p class="experience-location">Banha, Egypt</p>
+                    <p class="experience-period">June 2025</p>
+                    <ul class="experience-details">
+                        <li data-icon="fa-graduation-cap">Completed hands-on training in Artificial Intelligence, Machine Learning, and Deep Learning algorithms.</li>
+                        <li data-icon="fa-python">Gained practical experience with Python and key libraries such as NumPy, Pandas, Matplotlib, and scikit-learn.</li>
+                        <li data-icon="fa-calculator">Applied mathematics for AI, data preprocessing, feature engineering, and model evaluation.</li>
+                        <li data-icon="fa-robot">Developed predictive models using algorithms such as Linear Regression, Decision Trees, SVM, and K-Means.</li>
+                        <li data-icon="fa-brain">Explored advanced AI concepts including Deep Learning, AI development frameworks, and Huawei AI platforms.</li>
+                        <li data-icon="fa-microchip">Introduced to cutting-edge AI applications and Quantum Computing in the context of Machine Learning.</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item fade-in">
+                    <h3>National Telecommunication Institute (NTI)</h3>
+                    <p class="experience-position">Data Analytics</p>
+                    <p class="experience-location">Banha, Egypt</p>
+                    <p class="experience-period">June 2025</p>
+                    <ul class="experience-details">
+                        <li data-icon="fa-clock">Completed 90 hours of training in data collection, management, preprocessing, and analytics workflows.</li>
+                        <li data-icon="fa-database">Acquired practical experience in SQL for data extraction, joins, subqueries, and transformation.</li>
+                        <li data-icon="fa-broom">Gained hands-on skills in data cleaning, handling missing values, duplicates, and outliers.</li>
+                        <li data-icon="fa-code">Worked with Python (Pandas, NumPy) and R for data manipulation and transformation.</li>
+                        <li data-icon="fa-project-diagram">Built end-to-end data pipeline projects integrating SQL and Python for business insights.</li>
+                        <li data-icon="fa-chart-line">Applied data analytics techniques across descriptive, diagnostic, predictive, and prescriptive models.</li>
+                        <li data-icon="fa-chart-bar">Developed interactive dashboards and business reports using Excel and Power BI.</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item fade-in">
+                    <h3>ITI Platform Mahara-Tech</h3>
+                    <p class="experience-position">Practical Machine Learning for Data Scientists</p>
+                    <p class="experience-period">June 2025</p>
+                    <ul class="experience-details">
+                        <li data-icon="fa-cogs">Building and tuning ML models with scikit-learn</li>
+                        <li data-icon="fa-tasks">From preprocessing to evaluation</li>
+                        <li data-icon="fa-project-diagram">Applying Supervised/Unsupervised techniques</li>
+                        <li data-icon="fa-sliders-h">Feature engineering, hyperparameter tuning, metrics</li>
+                        <li data-icon="fa-stream">Working with data pipelines</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category fade-in">
+                    <h3>Programming Languages</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item fade-in">
+                            <i class="fab fa-python" style="color: #3776ab;"></i>
+                            <h4>Python</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="90%"></div>
+                            </div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fab fa-java"></i>
+                            <h4>Java</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="75%"></div>
+                            </div>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-code"></i>
+                            <h4>C++</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="85%"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-database"></i>
+                            <h4>SQL</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="80%"></div>
+                            </div>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fab fa-html5"></i>
+                            <h4>HTML/CSS</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="70%"></div>
+                            </div>
+                            <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fab fa-js"></i>
+                            <h4>JavaScript</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="65%"></div>
+                            </div>
+                            <span class="skill-percentage">65%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3>Developer Tools</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-code"></i>
+                            <h4>Visual Studio</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="75%"></div>
+                            </div>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-code"></i>
+                            <h4>VS Code</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="80%"></div>
+                            </div>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-code"></i>
+                            <h4>PyCharm</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="75%"></div>
+                            </div>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-laptop-code"></i>
+                            <h4>Colab</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="90%"></div>
+                            </div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-chart-bar"></i>
+                            <h4>Kaggle</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="85%"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3>Libraries & Frameworks</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-calculator"></i>
+                            <h4>NumPy</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="85%"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-table"></i>
+                            <h4>Pandas</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="90%"></div>
+                            </div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-brain"></i>
+                            <h4>scikit-learn</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="80%"></div>
+                            </div>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Matplotlib</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="85%"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-chart-area"></i>
+                            <h4>Seaborn</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="80%"></div>
+                            </div>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fas fa-file-excel"></i>
+                            <h4>Excel</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="85%"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-item fade-in">
+                            <i class="fab fa-python" style="color: #092e20;"></i>
+                            <h4>Django</h4>
+                            <div class="skill-bar">
+                                <div class="skill-bar-fill" data-width="75%"></div>
+                            </div>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category fade-in">
+                    <h3>Technical Skills</h3>
+                    <div class="skills-boxes">
+                        <div class="skill-box">
+                            <h4><i class="fas fa-code"></i> Programming & Scripting</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-check-circle"></i> Python (NumPy, <span style="color: #150458; font-weight: bold;">Pandas</span>, scikit-learn, Matplotlib, TensorFlow basics)</li>
+                                <li><i class="fas fa-check-circle"></i> SQL (Joins, subqueries, transformations, query optimization)</li>
+                                <li><i class="fas fa-check-circle"></i> C++ (Data Structures, Algorithms, Compiler Design)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-database"></i> Data Engineering & Analytics</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-check-circle"></i> ETL pipelines (Extract, Transform, Load)</li>
+                                <li><i class="fas fa-check-circle"></i> Data preprocessing, cleaning, feature selection</li>
+                                <li><i class="fas fa-check-circle"></i> Data visualization with Power BI, Matplotlib, Excel</li>
+                                <li><i class="fas fa-check-circle"></i> Working with structured & unstructured data (databases, APIs, web scraping)</li>
+                                <li><i class="fas fa-check-circle"></i> Business intelligence reporting and dashboard building</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-brain"></i> Machine Learning & AI</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-check-circle"></i> Supervised & Unsupervised learning (Linear Regression, Decision Trees, Naïve Bayes, SVM, K-Means, Clustering)</li>
+                                <li><i class="fas fa-check-circle"></i> Deep Learning foundations (Neural Networks, Huawei AI platforms)</li>
+                                <li><i class="fas fa-check-circle"></i> Model evaluation, hyperparameter tuning, feature engineering</li>
+                                <li><i class="fas fa-check-circle"></i> Quantum Computing basics in ML context</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-tools"></i> Software & Tools</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-check-circle"></i> Power BI, Excel (data analysis & visualization)</li>
+                                <li><i class="fas fa-check-circle"></i> Matplotlib, Seaborn (Python visualization libraries)</li>
+                                <li><i class="fas fa-check-circle"></i> Jupyter Notebook, Google Colab</li>
+                                <li><i class="fas fa-check-circle"></i> Huawei AI Academy platforms</li>
+                                <li><i class="fas fa-check-circle"></i> GitHub (version control, project collaboration)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-laptop-code"></i> Computer Science Foundations</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-check-circle"></i> Data Structures & Algorithms Analysis</li>
+                                <li><i class="fas fa-check-circle"></i> Operating Systems & Compiler Design</li>
+                                <li><i class="fas fa-check-circle"></i> Microprocessors & Computer Architecture</li>
+                                <li><i class="fas fa-check-circle"></i> Database Management (Relational & NoSQL)</li>
+                                <li><i class="fas fa-check-circle"></i> Software Engineering & Web Development</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-network-wired"></i> Networking & Systems</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-check-circle"></i> CCNA fundamentals (network protocols, routing, switching)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category fade-in">
+                    <h3>Soft Skills</h3>
+                    <div class="skills-boxes">
+                        <div class="skill-box">
+                            <h4><i class="fas fa-lightbulb"></i> Thinking Skills</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-star"></i> Problem-solving & analytical thinking</li>
+                                <li><i class="fas fa-star"></i> Critical thinking & decision making</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-users"></i> Interpersonal Skills</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-star"></i> Team-based project collaboration</li>
+                                <li><i class="fas fa-star"></i> Communication & presentation skills</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-tasks"></i> Work Management</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-star"></i> Technical documentation and reporting</li>
+                                <li><i class="fas fa-star"></i> Time management & organization</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-sync-alt"></i> Adaptability</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-star"></i> Adaptability & continuous learning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">💡 Services</h2>
+            <div class="services-container">
+                <div class="skill-category fade-in">
+                    <h3>Professional Services</h3>
+                    <div class="skills-boxes">
+                        <div class="skill-box">
+                            <h4><i class="fas fa-database"></i> Database Design & Management</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-check-circle"></i> Designing structured databases following normalization standards</li>
+                                <li><i class="fas fa-check-circle"></i> Ensuring efficient storage, easy querying, and high security</li>
+                                <li><i class="fas fa-check-circle"></i> <strong>Applied Project:</strong> Bank Project – Built the database from scratch for customers, accounts, loans, and transactions</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-exchange-alt"></i> ETL Processes (Extract, Transform, Load)</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-check-circle"></i> Developing data pipelines to extract, clean, and transform raw data</li>
+                                <li><i class="fas fa-check-circle"></i> Integrating data from multiple sources into analysis-ready datasets</li>
+                                <li><i class="fas fa-check-circle"></i> <strong>Applied Project:</strong> Bank Project – Designed ETL workflows to integrate customer and transaction data before visualization</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-chart-line"></i> Data Analysis</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-check-circle"></i> Using Python and SQL to uncover patterns and calculate KPIs</li>
+                                <li><i class="fas fa-check-circle"></i> Generating insights that support business decisions</li>
+                                <li><i class="fas fa-check-circle"></i> <strong>Applied Project:</strong> Bank Project – Analyzed loan and transaction data to identify repayment rates and financial performance metrics</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-brain"></i> Predictive Modeling</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-check-circle"></i> Building machine learning models to predict behaviors and risks</li>
+                                <li><i class="fas fa-check-circle"></i> Using algorithms such as Random Forest and Decision Trees</li>
+                                <li><i class="fas fa-check-circle"></i> <strong>Applied Project:</strong> Employee Attrition Prediction – Developed a model to forecast employee turnover based on HR data</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="skill-box">
+                            <h4><i class="fas fa-chart-bar"></i> Dashboards & Data Visualization</h4>
+                            <ul class="skill-icon-list">
+                                <li><i class="fas fa-check-circle"></i> Transforming data into visual insights through interactive dashboards</li>
+                                <li><i class="fas fa-check-circle"></i> Using Power BI and Python, making results easy to interpret</li>
+                                <li><i class="fas fa-check-circle"></i> <strong>Applied Project:</strong> Bank Project – Created an interactive dashboard displaying customer, account, loan, and transaction data for decision-makers</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="certificates" class="section">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__pulse animate__infinite">Certificates</h2>
+            <div class="certificates-container">
+                <button class="slider-nav prev animate__animated animate__fadeInLeft" aria-label="Previous certificate"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-nav next animate__animated animate__fadeInRight" aria-label="Next certificate"><i class="fas fa-chevron-right"></i></button>
+                <div class="certificates-slider">
+                    <div class="certificates-grid">
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="Practical Machine Learning For Data Scientists.jpg" alt="Certificate 1" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Machine Learning Certificate</h4>
+                        <p class="course-name"><strong>Machine Learning Certificate</strong></p>
+                        <a href="Practical Machine Learning For Data Scientists.jpg" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="مقدمه في علوم البيانات.png" alt="Certificate 2" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Data Science Fundamentals</h4>
+                        <p class="course-name"><strong>Data Science Fundamentals</strong></p>
+                        <a href="مقدمه في علوم البيانات.png" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="Introduction to Artificial Intelligence and Applications.jpeg" alt="Certificate 3" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>AI Development</h4>
+                        <p class="course-name"><strong>AI Development</strong></p>
+                        <a href="Introduction to Artificial Intelligence and Applications.jpeg" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="python Programming.jpg" alt="Certificate 4" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Python Programming</h4>
+                        <p class="course-name"><strong>Python Programming</strong></p>
+                        <a href="python Programming.jpg" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="Python and Django.jpg" alt="Certificate 5" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Web Development</h4>
+                        <p class="course-name"><strong>Web Development</strong></p>
+                        <a href="Python and Django.jpg" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="microsoft sql server_.jpg" alt="Certificate 6" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Database Management</h4>
+                        <p class="course-name"><strong>Database Management</strong></p>
+                        <a href="microsoft sql server_.jpg" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="Python For Data Science and Machine Learning.jpg" alt="Certificate 7" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Data Analysis</h4>
+                        <p class="course-name"><strong>Data Analysis</strong></p>
+                        <a href="Python For Data Science and Machine Learning.jpg" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="Data Structuers and OOP With C++.jpg" alt="Certificate 8" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Software Engineering</h4>
+                        <p class="course-name"><strong>Software Engineering</strong></p>
+                        <a href="Data Structuers and OOP With C++.jpg" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="Java level 1.jpeg" alt="Certificate 9" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Cloud Computing</h4>
+                        <p class="course-name"><strong>Cloud Computing</strong></p>
+                        <a href="Java level 1.jpeg" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="CCNA.jpeg" alt="Certificate 10" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Network Security</h4>
+                        <p class="course-name"><strong>Network Security</strong></p>
+                        <a href="CCNA.jpeg" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="The Legal Framework for Digital Technology and Communications in Egypt.jpg" alt="Certificate 11" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Digital Technology Legal Framework</h4>
+                        <p class="course-name"><strong>Digital Technology Legal Framework</strong></p>
+                        <a href="The Legal Framework for Digital Technology and Communications in Egypt.jpg" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+
+                <div class="certificate-item fade-in">
+                    <div class="certificate-image">
+                        <img src="Getting Started with Deep Learning.png" alt="Certificate 12" loading="lazy" width="300" height="200">
+                    </div>
+                    <div class="certificate-info">
+                        <h4>Deep Learning Fundamentals</h4>
+                        <p class="course-name"><strong>Getting Started with Deep Learning</strong></p>
+                        <a href="Getting Started with Deep Learning.png" class="btn" download>View/Download</a>
+                    </div>
+                </div>
+
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card fade-in">
+                    <h3>Employee Attrition Prediction</h3>
+                    <p class="project-date">June 2025</p>
+                    <p class="project-description">Predict employee attrition using Random Forest & Logistic Regression with accuracy evaluation</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>scikit-learn</span>
+                        <span>Pandas</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn"><i class="fas fa-info-circle"></i> View Details</a>
+                        <a href="https://github.com/aahhmmeeds/project-Machine-" target="_blank" class="btn"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in">
+                    <h3>Weather Forecasting Model</h3>
+                    <p class="project-date">June 2025</p>
+                    <p class="project-description">Rain prediction using Decision Trees & SVM with weather features</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>scikit-learn</span>
+                        <span>Matplotlib</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn"><i class="fas fa-info-circle"></i> View Details</a>
+                        <a href="https://github.com/aahhmmeeds" target="_blank" class="btn"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in">
+                    <h3>Road Accident Prediction</h3>
+                    <p class="project-date">June 2025</p>
+                    <p class="project-description">Integrated 3 datasets from 2018 and trained ML model to predict accident severity with data cleaning and feature engineering</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>scikit-learn</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn"><i class="fas fa-info-circle"></i> View Details</a>
+                        <a href="https://github.com/aahhmmeeds" target="_blank" class="btn"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in">
+                    <h3>Breast Cancer Detection</h3>
+                    <p class="project-date">June 2025</p>
+                    <p class="project-description">Classification on Wisconsin dataset (benign vs malignant) with Precision/Recall metrics</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>scikit-learn</span>
+                        <span>NumPy</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn"><i class="fas fa-info-circle"></i> View Details</a>
+                        <a href="https://github.com/aahhmmeeds" target="_blank" class="btn"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in">
+                    <h3>GPA Calculator</h3>
+                    <p class="project-date">October 2022</p>
+                    <p class="project-description">C++ application for GPA calculation and academic status</p>
+                    <div class="project-tech">
+                        <span>C++</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn"><i class="fas fa-info-circle"></i> View Details</a>
+                        <a href="https://github.com/aahhmmeeds" target="_blank" class="btn"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Highlights Section -->
+    <section id="highlights" class="section usp-section">
+        <div class="container">
+            <h2 class="section-title">Key Highlights</h2>
+            <div class="usp-content">
+                <div class="usp-highlights">
+                    <ul class="usp-list">
+                        <li class="usp-item fade-in">
+                            <i class="fas fa-code"></i>
+                            <div class="usp-item-content">
+                                <h4>Technical Stack</h4>
+                                <p>Python, SQL, Machine Learning, Data Analysis, ETL, Power BI</p>
+                            </div>
+                        </li>
+                        <li class="usp-item fade-in">
+                            <i class="fas fa-laptop-code"></i>
+                            <div class="usp-item-content">
+                                <h4>Hands-On Experience</h4>
+                                <p>150+ NumPy problems, real-world data pipelines, and end-to-end project execution</p>
+                            </div>
+                        </li>
+                        <li class="usp-item fade-in">
+                            <i class="fas fa-chart-line"></i>
+                            <div class="usp-item-content">
+                                <h4>Proven Impact</h4>
+                                <p>Built predictive models for HR, healthcare, and public safety domains</p>
+                            </div>
+                        </li>
+                        <li class="usp-item fade-in">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div class="usp-item-content">
+                                <h4>Continuous Learner</h4>
+                                <p>Certified in Practical Machine Learning and Data Engineering methodologies</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="institutions" class="section">
+        <div class="container">
+            <h2 class="section-title">🏛️ Educational & Technology Institutions</h2>
+            <div class="institutions-container">
+                <div class="institutions-grid">
+                    <div class="institution-item fade-in">
+                        <div class="institution-logo">
+                            <img src="zcLogo.svg" alt="Zewail City of Science and Technology" loading="lazy">
+                        </div>
+                        <div class="institution-info">
+                            <h4>Zewail City of Science and Technology</h4>
+                            <p>مدينة زويل للعلوم والتكنولوجيا</p>
+                            <div class="institution-badge">Science & Technology</div>
+                        </div>
+                    </div>
+                    <div class="institution-item fade-in">
+                        <div class="institution-logo">
+                            <img src="ITI.jpg" alt="Information Technology Institute" loading="lazy">
+                        </div>
+                        <div class="institution-info">
+                            <h4>Information Technology Institute</h4>
+                            <p>معهد تكنولوجيا المعلومات</p>
+                            <div class="institution-badge">ITI Training</div>
+                        </div>
+                    </div>
+                    <div class="institution-item fade-in">
+                        <div class="institution-logo">
+                            <img src="NTI.jpg" alt="National Telecommunication Institute" loading="lazy">
+                        </div>
+                        <div class="institution-info">
+                            <h4>National Telecommunication Institute</h4>
+                            <p>المعهد القومي للاتصالات</p>
+                            <div class="institution-badge">Telecommunications</div>
+                        </div>
+                    </div>
+                    <div class="institution-item fade-in">
+                        <div class="institution-logo">
+                            <img src="DIPE.jpg" alt="Digital Egypt Pioneers Initiative" loading="lazy">
+                        </div>
+                        <div class="institution-info">
+                            <h4>Digital Egypt Pioneers Initiative</h4>
+                            <p>مبادرة رواد مصر الرقمية</p>
+                            <div class="institution-badge">Digital Transformation</div>
+                        </div>
+                    </div>
+                    <div class="institution-item fade-in">
+                        <div class="institution-logo">
+                            <img src="impact.jpg" alt="IMPACT Learning Center" loading="lazy">
+                        </div>
+                        <div class="institution-info">
+                            <h4>IMPACT Learning Center</h4>
+                            <p>مركز إمباكت للتدريب</p>
+                            <div class="institution-badge">Professional Training</div>
+                        </div>
+                    </div>
+                    <div class="institution-item fade-in">
+                        <div class="institution-logo">
+                            <img src="huawei.jpg" alt="HUAWEI" loading="lazy">
+                        </div>
+                        <div class="institution-info">
+                            <h4>HUAWEI</h4>
+                            <p>هواوي</p>
+                            <div class="institution-badge">Technology & Innovation</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="online-platforms" class="section">
+        <div class="container">
+            <h2 class="section-title">🌐 Online Learning Platforms</h2>
+            <div class="platforms-container">
+                <div class="platforms-grid">
+                    <div class="platform-item fade-in">
+                        <div class="platform-logo">
+                            <img src="almentor.jpg" alt="Almentor" loading="lazy">
+                        </div>
+                        <div class="platform-info">
+                            <h4>Almentor</h4>
+                            <p>منصة التعلم الإلكتروني العربية</p>
+                            <div class="platform-badge">Arabic Learning</div>
+                        </div>
+                    </div>
+                    <div class="platform-item fade-in">
+                        <div class="platform-logo">
+                            <img src="Udemy.jpg" alt="Udemy" loading="lazy">
+                        </div>
+                        <div class="platform-info">
+                            <h4>Udemy</h4>
+                            <p>منصة الدورات التدريبية العالمية</p>
+                            <div class="platform-badge">Global Courses</div>
+                        </div>
+                    </div>
+                    <div class="platform-item fade-in">
+                        <div class="platform-logo">
+                            <img src="udacity.png" alt="Udacity" loading="lazy">
+                        </div>
+                        <div class="platform-info">
+                            <h4>Udacity</h4>
+                            <p>منصة التكنولوجيا والذكاء الاصطناعي</p>
+                            <div class="platform-badge">AI & Tech</div>
+                        </div>
+                    </div>
+                    <div class="platform-item fade-in">
+                        <div class="platform-logo">
+                            <img src="nvidia.png" alt="NVIDIA" loading="lazy">
+                        </div>
+                        <div class="platform-info">
+                            <h4>NVIDIA</h4>
+                            <p>منصة التعلم في مجال الذكاء الاصطناعي</p>
+                            <div class="platform-badge">Deep Learning</div>
+                        </div>
+                    </div>
+                    <div class="platform-item fade-in">
+                        <div class="platform-logo">
+                            <img src="Cisco Academy.jpg" alt="Cisco Academy" loading="lazy">
+                        </div>
+                        <div class="platform-info">
+                            <h4>Cisco Academy</h4>
+                            <p>أكاديمية سيسكو للشبكات</p>
+                            <div class="platform-badge">Networking</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials section moved before Contact section -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <h2 class="section-title">💬 Testimonials</h2>
+            <div class="testimonials-container">
+                <div class="testimonials-grid">
+                    <div class="testimonial-item fade-in">
+                        <div class="testimonial-image">
+                            <img src="ندي .png" alt="Nada Matar" loading="lazy" width="100" height="100">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"أحمد محترف جداً في عمله، سلم المشروع في الوقت المحدد وبجودة عالية. أنصح بالتعامل معه بشدة!"</p>
+                            <h4 class="testimonial-name">Nada Matar</h4>
+                            <p class="testimonial-position">مدير مشروع</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item fade-in">
+                        <div class="testimonial-image">
+                            <img src="مصطفي .png" alt="Mostafa Waleed" loading="lazy" width="100" height="100">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"تعاملت مع أحمد في عدة مشاريع وكان دائماً على قدر المسؤولية. أوصي به بشدة!"</p>
+                            <h4 class="testimonial-name">Mostafa Waleed</h4>
+                            <p class="testimonial-position">مطور برمجيات</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item fade-in">
+                        <div class="testimonial-image">
+                            <img src="كريمه .png" alt="Karima Ahmed" loading="lazy" width="100" height="100">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"أحمد مطور ممتاز ومحترف في التعامل. سعيدة جداً بالتعاون معه."</p>
+                            <h4 class="testimonial-name">Karima Ahmed</h4>
+                            <p class="testimonial-position">مصممة واجهات</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item fade-in">
+                        <div class="testimonial-image">
+                            <img src="محمد .png" alt="Mohamed Ali" loading="lazy" width="100" height="100">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p class="testimonial-text">"تعاملت مع أحمد في مشروع تحليل بيانات معقد وكان أداؤه ممتازاً. سأتعامل معه مجدداً بالتأكيد."</p>
+                            <h4 class="testimonial-name">Mohamed Ali</h4>
+                            <p class="testimonial-position">محلل بيانات</p>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-item fade-in">
+                        <div class="testimonial-image">
+                            <img src="خمسات .png" alt="خمسات" loading="lazy" width="100" height="100">
+                        </div>
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial-text">"عمل احترافي ومتابعة مستمرة. أنصح بالتعامل مع أحمد لأي مشروع تقني."</p>
+                            <h4 class="testimonial-name">خمسات</h4>
+                            <p class="testimonial-position">رجل أعمال</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact section with horizontal icons -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in" style="background: linear-gradient(135deg, #4285f4, #34a853); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 30px; font-size: 2.5rem; text-align: center; font-weight: 700; text-shadow: 0 2px 10px rgba(66, 133, 244, 0.2); width: 100%; display: block;">Contact Me</h2>
+            <div class="contact-content" style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; max-width: 1200px; margin: 0 auto;">
+                <div class="contact-info" style="background: linear-gradient(135deg, rgba(66, 133, 244, 0.05) 0%, rgba(52, 168, 83, 0.05) 100%); border-radius: 12px; padding: 20px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05); margin-bottom: 25px;">
+                    <div class="contact-item fade-in" style="display: flex; align-items: center; padding: 12px 0; border-bottom: 1px solid rgba(66, 133, 244, 0.1);">
+                        <div style="background: linear-gradient(135deg, rgba(52, 168, 83, 0.1) 0%, rgba(66, 133, 244, 0.1) 100%); border-radius: 12px; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
+                            <i class="fas fa-envelope animate__animated animate__pulse animate__infinite" style="font-size: 1.8rem; color: #34a853;"></i>
+                        </div>
+                        <div style="flex-grow: 1;">
+                            <h4 style="margin: 0 0 5px 0; color: #333; font-size: 1rem;">Email</h4>
+                            <p id="email-text" style="margin: 0; font-size: 1.1rem; color: #4285f4;">ahmedsameh01095@gmail.com</p>
+                        </div>
+                        <button class="copy-btn" data-copy="ahmedsameh01095@gmail.com" aria-label="Copy Email" style="background: linear-gradient(135deg, #34a853, #4285f4); border-radius: 12px; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border: none; cursor: pointer; color: white;">
+                            <i class="fas fa-copy" style="font-size: 1.1rem;"></i>
+                        </button>
+                    </div>
+                    <div class="contact-item fade-in" style="display: flex; align-items: center; padding: 12px 0; border-bottom: 1px solid rgba(66, 133, 244, 0.1);">
+                        <div style="background: linear-gradient(135deg, rgba(66, 133, 244, 0.1) 0%, rgba(219, 68, 55, 0.1) 100%); border-radius: 12px; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
+                            <i class="fas fa-phone animate__animated animate__pulse animate__infinite" style="font-size: 1.8rem; color: #4285f4;"></i>
+                        </div>
+                        <div style="flex-grow: 1;">
+                            <h4 style="margin: 0 0 5px 0; color: #333; font-size: 1rem;">Phone</h4>
+                            <p id="phone-text" style="margin: 0; font-size: 1.1rem; color: #4285f4;">+201095449007</p>
+                        </div>
+                        <button class="copy-btn" data-copy="+201095449007" aria-label="Copy Phone Number" style="background: linear-gradient(135deg, #4285f4, #ea4335); border-radius: 12px; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border: none; cursor: pointer; color: white;">
+                            <i class="fas fa-copy" style="font-size: 1.1rem;"></i>
+                        </button>
+                    </div>
+                    <div class="contact-item fade-in" style="display: flex; align-items: center; padding: 12px 0;">
+                        <div style="background: linear-gradient(135deg, rgba(219, 68, 55, 0.1) 0%, rgba(251, 188, 5, 0.1) 100%); border-radius: 12px; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; margin-right: 15px;">
+                            <i class="fas fa-map-marker-alt animate__animated animate__pulse animate__infinite" style="font-size: 1.8rem; color: #ea4335;"></i>
+                        </div>
+                        <div style="flex-grow: 1;">
+                            <h4 style="margin: 0 0 5px 0; color: #333; font-size: 1rem;">Location</h4>
+                            <p style="margin: 0; font-size: 1.1rem; color: #4285f4;">El-Shorouk, Cairo, Egypt</p>
+                        </div>
+                    </div>
+                
+                    <div class="contact-social fade-in" style="background: linear-gradient(135deg, rgba(66, 133, 244, 0.05) 0%, rgba(52, 168, 83, 0.05) 100%); border-radius: 12px; padding: 20px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05); display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px;">
+                        <a href="https://www.linkedin.com/in/ahmed-sammeh" target="_blank" class="social-btn animate__animated animate__bounceIn" style="background: linear-gradient(135deg, rgba(0, 119, 181, 0.1) 0%, rgba(0, 119, 181, 0.2) 100%); border-radius: 12px; width: 80px; height: 80px; padding: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                            <i class="fab fa-linkedin animate__animated animate__heartBeat animate__delay-2s animate__repeat-2" style="font-size: 2.2rem; color: #0077b5;"></i>
+                            <span style="color: #333; font-weight: 500; font-size: 0.9rem;">LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/aahhmmeeds" target="_blank" class="social-btn animate__animated animate__bounceIn animate__delay-1s" style="background: linear-gradient(135deg, rgba(51, 51, 51, 0.1) 0%, rgba(51, 51, 51, 0.2) 100%); border-radius: 12px; width: 80px; height: 80px; padding: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                            <i class="fab fa-github animate__animated animate__heartBeat animate__delay-3s animate__repeat-2" style="font-size: 2.2rem; color: #333;"></i>
+                            <span style="color: #333; font-weight: 500; font-size: 0.9rem;">GitHub</span>
+                        </a>
+                        <a href="https://mostaql.com/u/202220064ahmed" target="_blank" class="social-btn animate__animated animate__bounceIn animate__delay-2s" style="background: linear-gradient(135deg, rgba(31, 189, 80, 0.1) 0%, rgba(31, 189, 80, 0.2) 100%); border-radius: 12px; width: 80px; height: 80px; padding: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                            <i class="fas fa-briefcase animate__animated animate__heartBeat animate__delay-4s animate__repeat-2" style="font-size: 2.2rem; color: #1fbd50;"></i>
+                            <span style="color: #333; font-weight: 500; font-size: 0.9rem;">Mostaql</span>
+                        </a>
+                        <a href="https://khamsat.com/user/ahmedsameh01095" target="_blank" class="social-btn animate__animated animate__bounceIn animate__delay-3s" style="background: linear-gradient(135deg, rgba(255, 157, 44, 0.1) 0%, rgba(255, 157, 44, 0.2) 100%); border-radius: 12px; width: 80px; height: 80px; padding: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                            <i class="fas fa-star animate__animated animate__heartBeat animate__delay-5s animate__repeat-2" style="font-size: 2.2rem; color: #ff9d2c;"></i>
+                            <span style="color: #333333; font-weight: 500; font-size: 0.9rem;">Khamsat</span>
+                        </a>
+                        <a href="https://upwork.com/freelancers/~01342d40f26d71c68c" target="_blank" class="social-btn animate__animated animate__bounceIn animate__delay-4s" style="background: linear-gradient(135deg, rgba(111, 218, 68, 0.1) 0%, rgba(111, 218, 68, 0.2) 100%); border-radius: 12px; width: 80px; height: 80px; padding: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                            <i class="fas fa-globe animate__animated animate__heartBeat animate__delay-6s animate__repeat-2" style="font-size: 2.2rem; color: #6fda44;"></i>
+                            <span style="color: #333; font-weight: 500; font-size: 0.9rem;">Upwork</span>
+                        </a>
+                        <a href="https://www.peopleperhour.com/freelancer/ahmed-sameh-zymxywqz" target="_blank" class="social-btn animate__animated animate__bounceIn animate__delay-5s" style="background: linear-gradient(135deg, rgba(41, 178, 254, 0.1) 0%, rgba(41, 178, 254, 0.2) 100%); border-radius: 12px; width: 80px; height: 80px; padding: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+                            <i class="fas fa-laptop-code animate__animated animate__heartBeat animate__delay-7s animate__repeat-2" style="font-size: 2.2rem; color: #29b2fe;"></i>
+                            <span style="color: #333; font-weight: 500; font-size: 0.9rem;">Freelancer</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form fade-in" style="background: linear-gradient(135deg, rgba(66, 133, 244, 0.05) 0%, rgba(52, 168, 83, 0.05) 100%); border-radius: 12px; padding: 25px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);">
+                    <h3 class="form-title" style="color: #4285f4; margin-bottom: 20px; text-align: center; font-weight: 600;">Send Me a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group" style="margin-bottom: 18px; position: relative;">
+                            <i class="fas fa-user" style="position: absolute; left: 15px; top: 14px; color: #4285f4; font-size: 1.2rem;"></i>
+                            <input type="text" id="name" name="name" placeholder="Name" required class="animate__animated animate__fadeIn" style="padding: 12px 15px 12px 45px; border-radius: 8px; border: 1px solid rgba(66, 133, 244, 0.3); width: 100%; font-size: 1rem; transition: all 0.3s ease;">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 18px; position: relative;">
+                            <i class="fas fa-envelope" style="position: absolute; left: 15px; top: 14px; color: #34a853; font-size: 1.2rem;"></i>
+                            <input type="email" id="email" name="email" placeholder="Email" required class="animate__animated animate__fadeIn animate__delay-1s" style="padding: 12px 15px 12px 45px; border-radius: 8px; border: 1px solid rgba(52, 168, 83, 0.3); width: 100%; font-size: 1rem; transition: all 0.3s ease;">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 22px; position: relative;">
+                            <i class="fas fa-comment" style="position: absolute; left: 15px; top: 14px; color: #ea4335; font-size: 1.2rem;"></i>
+                            <textarea id="message" name="message" placeholder="Message" required class="animate__animated animate__fadeIn animate__delay-2s" style="padding: 12px 15px 12px 45px; border-radius: 8px; border: 1px solid rgba(234, 67, 53, 0.3); width: 100%; min-height: 120px; font-size: 1rem; transition: all 0.3s ease;"></textarea>
+                        </div>
+                        <button type="submit" class="btn animate__animated animate__pulse animate__infinite" style="background: linear-gradient(135deg, #4285f4, #34a853); border: none; box-shadow: 0 4px 10px rgba(66, 133, 244, 0.3); transition: all 0.3s ease; padding: 12px 25px; border-radius: 8px; color: white; font-weight: 600; width: 100%; display: flex; align-items: center; justify-content: center;"><i class="fas fa-paper-plane" style="margin-right: 10px; font-size: 1.2rem;"></i>Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <p>&copy; 2025 Ahmed Sameh. جميع الحقوق محفوظة.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">الرئيسية</a>
+                    <a href="#about">نبذة</a>
+                    <a href="#education">التعليم</a>
+                    <a href="#experience">الخبرات</a>
+                    <a href="#projects">المشاريع</a>
+                    <a href="#skills">المهارات</a>
+                    <a href="#services">الخدمات</a>
+                    <a href="#certificates">الشهادات</a>
+                    <a href="#contact">تواصل</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="cartoon-character.js"></script>
+</body>
+</html>
